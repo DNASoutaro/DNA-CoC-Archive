@@ -4,6 +4,2099 @@
   "count": 219,
   "characters": [
     {
+      "charaId": "5558524",
+      "source": "https://charasheet.vampire-blood.net/5558524",
+      "title": "かみあく",
+      "name": "北條 茗明（ほうじょう めいあ）",
+      "job": "狂信者",
+      "age": "32",
+      "sex": "男",
+      "origin": "日本",
+      "tags": [
+        "遺伝子の探索者"
+      ],
+      "imageId": null,
+      "stats": {
+        "STR": 16,
+        "CON": 11,
+        "POW": 18,
+        "DEX": 12,
+        "APP": 13,
+        "SIZ": 17,
+        "INT": 15,
+        "EDU": 17,
+        "HP": 14,
+        "MP": 18,
+        "SAN_current": 90,
+        "SAN_max": 99,
+        "アイデア": 75,
+        "幸運": 90,
+        "知識": 85,
+        "DB": "1d6"
+      },
+      "skills": [
+        {
+          "name": "回避",
+          "subname": null,
+          "value": 75,
+          "initial": 24,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 24,
+            "job": 51,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "キック",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "組み付き",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "こぶし（パンチ）",
+          "subname": "パンチ",
+          "value": 50,
+          "initial": 50,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true
+        },
+        {
+          "name": "頭突き",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "投擲",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "マーシャルアーツ",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "拳銃",
+          "subname": null,
+          "value": 75,
+          "initial": 20,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 20,
+            "job": 25,
+            "interest": 0,
+            "growth": 0,
+            "other": 30
+          }
+        },
+        {
+          "name": "サブマシンガン",
+          "subname": null,
+          "value": 50,
+          "initial": 15,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 35
+          }
+        },
+        {
+          "name": "ショットガン",
+          "subname": null,
+          "value": 50,
+          "initial": 30,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 30,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 20
+          }
+        },
+        {
+          "name": "マシンガン",
+          "subname": null,
+          "value": 50,
+          "initial": 15,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 35
+          }
+        },
+        {
+          "name": "ライフル",
+          "subname": null,
+          "value": 50,
+          "initial": 25,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 25
+          }
+        },
+        {
+          "name": "杖",
+          "subname": null,
+          "value": 70,
+          "initial": 1,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 45,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "応急手当",
+          "subname": null,
+          "value": 30,
+          "initial": 30,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 30,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "鍵開け",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "隠す",
+          "subname": null,
+          "value": 70,
+          "initial": 15,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 55,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "隠れる",
+          "subname": null,
+          "value": 50,
+          "initial": 10,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 40,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "聞き耳",
+          "subname": null,
+          "value": 60,
+          "initial": 25,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 35,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "忍び歩き",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "写真術",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "精神分析",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "追跡",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "登攀",
+          "subname": null,
+          "value": 40,
+          "initial": 40,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 40,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "図書館",
+          "subname": null,
+          "value": 75,
+          "initial": 25,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 50,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "目星",
+          "subname": null,
+          "value": 70,
+          "initial": 25,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 45,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "運転",
+          "subname": null,
+          "value": 20,
+          "initial": 20,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 20,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "機械修理",
+          "subname": null,
+          "value": 20,
+          "initial": 20,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 20,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "重機械操作",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "乗馬",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "水泳",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "製作",
+          "subname": "パン",
+          "value": 75,
+          "initial": 5,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 70,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "操縦",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "跳躍",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "電気修理",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "ナビゲート",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "変装",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "言いくるめ",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "信用",
+          "subname": null,
+          "value": 15,
+          "initial": 15,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "説得",
+          "subname": null,
+          "value": 15,
+          "initial": 15,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "値切り",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "母国語",
+          "subname": null,
+          "value": 85,
+          "initial": 85,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 85,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "他の言語",
+          "subname": "英語",
+          "value": 10,
+          "initial": null,
+          "hasCheck": true,
+          "isAllocated": false,
+          "category": "その他",
+          "known": false,
+          "breakdown": {
+            "initial": 1,
+            "job": 9,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "医学",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "オカルト",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "化学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "クトゥルフ神話",
+          "subname": null,
+          "value": 0,
+          "initial": 0,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true
+        },
+        {
+          "name": "芸術",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "経理",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "考古学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "コンピューター",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "心理学",
+          "subname": null,
+          "value": 70,
+          "initial": 5,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 65,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "人類学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "生物学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "地質学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "電子工学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "天文学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "博物学",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "物理学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "法律",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "薬学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "歴史",
+          "subname": null,
+          "value": 20,
+          "initial": 20,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 20,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        }
+      ],
+      "rawText": "﻿タイトル：かみあく\r\n\r\nキャラクター名：北條 茗明（ほうじょう めいあ）\r\n職業：狂信者\r\n年齢：32 / 性別：男\r\n出身：日本\r\n髪の色：黒 / 瞳の色：赤と紫 / 肌の色：並\r\n身長：193\r\n体重：おもため\r\n\r\n■能力値■\r\nHP：14\r\nMP：18\r\nSAN：90/99\r\n\r\n　　　　 STR　 CON　 POW　 DEX　 APP　 SIZ　 INT　 EDU　 HP　 MP\r\n作成時　　16　　11　　18　　12　　13　　17　　15　　17　　14　　18\r\n成長等\r\n他修正\r\n=合計=　　16　　11　　18　　12　　13　　17　　15　　17　　14　　18\r\n\r\n■技能■\r\n\r\n------------------------ 戦闘系技能 ------------------------\r\n習得/名前　　　　　　 現在値　習得/名前　　　 現在値　習得/名前　　　　　 現在値\r\n●《回避》　　　　　　75％　　　《キック》　　25％　　　《組み付き》　　　25％\r\n　《こぶし（パンチ）》50％　　　《頭突き》　　10％　　　《投擲》　　　　　25％\r\n　《マーシャルアーツ》1％　　 ●《拳銃》　　　75％　　●《サブマシンガン》50％\r\n●《ショットガン》　　50％　　●《マシンガン》50％　　●《ライフル》　　　50％\r\n●《杖》　　　　　　　70％　　　《》　　　　　％　　　　《》　　　　　　　％\r\n\r\n\r\n------------------------ 探索系技能 ------------------------\r\n習得/名前　　 現在値　習得/名前　　 現在値　習得/名前　　 現在値\r\n　《応急手当》30％　　　《鍵開け》　1％　　 ●《隠す》　　70％\r\n●《隠れる》　50％　　●《聞き耳》　60％　　　《忍び歩き》10％\r\n　《写真術》　10％　　　《精神分析》1％　　　 《追跡》　　10％\r\n　《登攀》　　40％　　●《図書館》　75％　　●《目星》　　70％\r\n\r\n\r\n------------------------ 行動系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　 現在値\r\n　《運転》　　　20％　　　《機械修理》20％　　　《重機械操作》1％\r\n　《乗馬》　　　5％　　　 《水泳》　　25％　　●《製作(パン)》75％\r\n　《操縦()》　　1％　　　 《跳躍》　　25％　　　《電気修理》　10％\r\n　《ナビゲート》10％　　　《変装》　　1％　　　 《》　　　　　％\r\n\r\n\r\n------------------------ 交渉系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　　　　 現在値\r\n　《言いくるめ》5％　　　 《信用》　　15％　　　《説得》　　　　　　15％\r\n　《値切り》　　5％　　　 《母国語()》85％　　●《他の言語（英語）》10％\r\n\r\n\r\n------------------------ 知識系技能 ------------------------\r\n習得/名前　　　　　 現在値　習得/名前　　　　　 現在値　習得/名前　 現在値\r\n　《医学》　　　　　5％　　　 《オカルト》　　　5％　　　 《化学》　1％\r\n　《クトゥルフ神話》0％　　　 《芸術()》　　　　5％　　　 《経理》　10％\r\n　《考古学》　　　　1％　　　 《コンピューター》1％　　 ●《心理学》70％\r\n　《人類学》　　　　1％　　　 《生物学》　　　　1％　　　 《地質学》1％\r\n　《電子工学》　　　1％　　　 《天文学》　　　　1％　　　 《博物学》10％\r\n　《物理学》　　　　1％　　　 《法律》　　　　　5％　　　 《薬学》　1％\r\n　《歴史》　　　　　20％　　　《》　　　　　　　％　　　　《》　　　％\r\n\r\n\r\n■戦闘■\r\n\r\nダメージボーナス：1d6\r\n名称　　成功率　ダメージ　射程　　攻撃回数　装弾数　耐久力　/ 備考\r\nめん棒　　　70　1d6+db　　タッチ　　　　 1　　　 -　　　15　/ パン屋は持ってる。パンを伸ばす用。人も殴れる。\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n\r\n\r\n■所持品■\r\n名称　　　　　　　単価　個数　価格　備考\r\nステッキ　　　　　　　　1　　 0　　 私物。かっこいい。魔王っぽくて好き。芯が鋼材なので殴ると痛い。\r\n仮面　　　　　　　　　　1　　 0　　 私物。かっこいい。魔王っぽくて好き。デスゲームっぽいから持ってきたが重くて着けてると大変。\r\n懐中時計　　　　　　　　1　　 0　　 私物。かっこいい。ファンタジーらしくて好き。服に合うので愛用してる。\r\n衛生用品　　　　　　　　1　　 0　　 ハンカチ、ティッシュ、鏡、絆創膏、常備薬など。普通に使えるもの。\r\n除菌用アルコール　　　　1　　 0　　 汚れた手でパンを食べるな　腹を壊すぞ\r\n手帳とペン　　　　　　　1　　 0　　 楽しそうな事を色々メモしてる。直接的に神の事を書いたりはしていない。危機管理！\r\n小説　　　　　　　　　　2　　 0　　 ちょっと前に流行ってたデスゲーム物の文庫本。予習と気分を上げるために読んでる。面白い。\r\n名刺　　　　　　　　　　1　　 0　　 パン屋のチラシを兼ねた名刺。黒字に金の装飾。裏に可愛いパンの箔押しがある。\r\n財布　　　　　　　　　　1　　 0　　 身分証とか現金とか。身分証は偽造、仁屋ではなく北條名義。\r\n煙草とマッチ　　　　　　1　　 0　　 手巻きタバコ。仰々しい。娯楽のひとつとして嗜む程度。吸わないと居られないというほどでは無い。\r\n用途不明のもの　　　　　1　　 0　　 古い硬貨、海外のお守り、使い道のない鍵、アンティークのブローチなど。気に入って集めた物がごちゃ……と入っている。\r\n\r\n=所持品合計=　　　　　0\r\n\r\n所持金\r\n預金・借金\r\n\r\n■その他■\r\n\r\nメモ：\r\n特徴表\r\n・3-5 銃火器の達人\r\n　銃火器技能の初期値50%\r\n→狂信者の仕事柄扱いは学んでいる。ロマンの面で言えば剣とかのがかっこいいけど、実際現実で人を攫ったり贄のために殺したりする為の強さと携帯性の高さを考えたら銃が1番だった。非合法入手経路。\r\n\r\n・6-1 奇妙な幸運\r\n　神話生物によるランダム攻撃時に対象から除外\r\n→ニャルの信仰を始めてからいつの間にやら伴っていた運。元より運は良い方だった（POW18）が、それ以上の奇妙な幸運がある。なおこれまで神話生物とは遭遇していない（はずの）ため、どんな効果か本人は気付いていない。変な運の良さ自体は薄ら感じている。神のおかげだと思っている。\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\n職業技能の変更点（2010狂信者ベース）\r\n\r\n○任意の技能2種の部分\r\n『化学、電気修理、法律、薬学、ライフル、ショットガン、スタンガン』から2種の所を、選択肢に無い回避を追加。残り1つはショットガンを拳銃として選択。\r\n→脱法の為の法律、工作技能としての電気修理、他害技能としての戦闘技能や化学・薬学という解釈をしたため、交戦した際に必要となる技能として回避を採用。\r\n→現代日本において、大型になりがちなショットガンよりも拳銃の方が携帯性に優れており、取得や隠蔽に優れていると考えられる事から拳銃を採用。\r\n\r\n○説得\r\n説得技能を目星技能に変更\r\n→この性格なので他者を言葉で説き伏せようとはしない。やるなら物理。代わりに相手をよく観察して理解しようとはしてくれるので、観察眼という意味での目星に変更。\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\n「フゥーーーハッハッ！！！俺のパンは世界一！！！さぁ食え！！！」\r\n「おい貴様！！パンを残すな！！食材への冒涜だぞ！！……何？小麦アレルギー？\r\n……そうか……、寂しいな……仕方あるまい……お前の分は俺が食べておいてやろう……感謝しろ……」\r\n「何、折角の機会だ。楽しまねば損という物。喜ぶが良い、この俺と共にゲームに参加できるのだからな！」\r\n\r\n俺/お前、貴様/〇〇（呼び捨て、名前）\r\nカラーコード：ガーネット（#942343）\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\n偽名：北條 茗明（ほうじょう めいあ）\r\n本名：仁屋 流々亞（にや るるあ）\r\n\r\nやかましくて尊大な男。話し方と態度で勘違いされがちだがそんなに悪い奴ではない。尊大でやかましくて自尊心が高いだけ。\r\n信仰先が信仰先な事もあり、混沌とした事も大好き。面白い事にはすぐに食いつく。バグとかグリッチとかも好きなのでたまにAny%RTA動画とかも見てる。デスゲームなんかもそりゃ好きに決まっている。映画とか見るのも好き。楽しいから。\r\n\r\n狂信者である事を秘匿するためにパン屋を始めたが、これが案外面白く、今ではすっかりハマってしまっている。お金も稼げて美味しいためパンが好き。自分のパンに自信が大変ある。郊外でパン屋をやっている。おかげで朝は早起きだし体力も力もある。ただし、採算度外視気味のため経理は無い。美味いパンを楽しく作って売れれば満足。\r\nそれはそれとして、狂信者がメインではあるので、人殺しなどの裏稼業な仕事を受けたりする事もある。手っ取り早くお金が稼げる上に、神への信仰の儀に処分前の死体を使えたりして便利なため……採算度外視でもやっていけるのはこの金があるから。二足のわらじ。\r\n\r\n何にでも価値を見出す。収集癖。変なものからレアなものまでなんでも集める。\r\n何か渡す時に謙遜とかすると「何？！人に物を渡す時に卑下するんじゃない！お前にとってはそれが価値ある物なのだろう？ならばそれを寄越せ！有難く貰ってやろう！」などと言う。本心ではある。PLとしては変なもの集めててもおかしく思われない為です。PCも薄らそれは思ってはいる。便利だな！くらい。案外強か。\r\n\r\n過去、幼少期に黒髪赤目の人物に神の存在を教えられた。果たしてそれが本物のニャルラトホテプの化身だったのか、ただの狂信者だったのかは分からないが、田舎の退屈な暮らしに飽き飽きしていた茗明にとってはまさに神の天啓だった。\r\nその邂逅以降、神の意志のような、大いなる混沌の流れのようなものを感知できるようになった茗明は、この世の愉快な物を神に捧げるべく狂信者として動くようになった。多分目をつけられた理由は名前が神の御名に似ていて愉快だったから程度の物な気もします。\r\n他の誰にも気付かれぬように神についての知識を深めては、面白く享楽的な物を探し、神に奉納する。\r\nそれが正しい手順かどうかはさておき、まぁ神を思う気持ちさえあれば届くだろう！と思っている。なんて言ったって、我が主は千の貌を持ち、畏敬を意のままにする素晴らしき神なのだから！神の気まぐれに信者に目を向ける事など、神にとってはいつだって起こし得る容易い事だろう！\r\n高圧的で傲慢ながらも他者をリスペクトする姿勢を崩さないのは、今関わる誰かが神の化身たる可能性を常に考えているからでもある。\r\n布教はしない事もないものの、基本的に狂信者や宗教関係者であることがバレるリスクの方が現代社会では高い事を理解しているため、状況を見ない限りは表にも出さない。\r\n\r\n他者への理解を示す姿勢はあるし、好意的に接してくる人には好意を抱くし、敵対的に接してくる人には「なんだ貴様は」となるけど、それはさておき目的の為なら容赦なく全員殺せるタイプ。さっきまで隣で笑ってたのに、神の天啓受けたり、必要な犠牲だとなれば、「神の望みが然らば」で殺せる。それはそれ、これはこれ。必要に応じて適宜切り捨てられるタイプ。傲慢たる所以のひとつ。\r\n\r\n信仰先の神を殺せるか？と言われると、それが神の意思であると思えるのであれば(メタ的に言えば言い訳がきくのであれば)出来るタイプ。人に殺された程度で神が死ぬ訳もあるまいし、あれだけの力を誇る神が人間如きに殺されてくれるのだから、何らかの意図があり面白がってその道を選んだのだろう、と判断しがちなタイプ。神を信じてるからこそ殺せる。\r\n\r\n神の身体を集め、神と相見える事を目的として参加しているため、願いが叶うという噂についても、仮に本当に叶うのならば「神への謁見」が叶えばいいや、という認知。\r\nそれはさておき、神の身体を集めて謁見するのと、願いが叶うのとが別枠の場合は「世界最高峰に美味いパンを焼けるようになりたい」が願いとなる。これについてはどちらも共に本心。嘘は無い。\r\n\r\n\r\n「ここで愉快な死に方をすれば、信仰者ではない貴様でも死後我が神に会えるかもしれんなぁ。俺に感謝して死ぬが良い」\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\n技能のあれそれ\r\n\r\n・回避、銃火器技能：狂信者としている。人を殺す側なので……神に捧げる贄を作る時にいる。\r\n・杖：パン屋さんなのでいる。普通にパン屋として使う目的のついでに、武器としての目的もある。殴ると人は死ぬし、パンはモチモチになる。\r\n・隠す：狂信者としている。痕跡を隠す目的でも、武器を隠す目的でも使う。ガタイがあるから他者を隠すのも出来るかもしれない。\r\n・隠れる：狂信者としている。忍び歩く目的に近い。ただし、元のガタイがでかいのと声がデカイので隠すよりかは控えめ。\r\n・聞き耳：パン屋としても狂信者としてもいる。パンや食材の匂いの確認が強い。人の話も聞ける。他者に意識を配るためそれなりに高め。\r\n・図書館：趣味。本を読むのが好き。また、神を信仰するようになってから関連書籍を探すために本を読み漁っていたため、本を見漁るのには慣れている。\r\n・目星：パン屋としても狂信者としてもいる。他者への目配りや観察眼としての目星。人の行動や視線の動きをよく見ている。\r\n・製作（パン）：パン屋として必須。パン作りが楽しくて仕方ないために着々と極めた結果の技能値。美味いパンを貴方に届けたい。\r\n・他の言語（英語）：狂信者として学んでいる。どうやら我が神のカルトは英語圏に支部のある物が多いらしい。学んでおいて損はなかろう。の精神で勉強中。\r\n・心理学：狂信者としてもパン屋としても必須。人間の思考パターンや行動の方向性などを学ぶ事により、店の売上の面でも、他者コントロールや布教の面でも有用。\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\nイメソンプレイリスト\r\nご機嫌な曲ばっかり！死亡時に流したのはA QUEDAです\r\n\r\nhttps://youtube.com/playlist?list=PLdZkELHzUiWM&si=0eMZzle2cGlUNhCO\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\nKPに壁打ちした余談\r\n\r\n・一応信者である事がバレた時のために、信仰先の偽装の目的でゆるゆるなキリスト教徒のフリをしたりもする。十字架のペンダントを胸から下げているものの、よくよく見るとアンクの形状に近しい黒いペンダントになっている。暗黒のファラオの由縁とする。後でこれは立ち絵に足す分の装飾。\r\n\r\n・ワインが好き。美味しいから。一応上記設定に関連付けての設定でもある。\r\n\r\n・仮面を付けて参戦した理由は、デスゲームっぽくてテンションが上がるの他に、無貌の神たる主に影響を受けてという理由もあるが、普通に重いし視界が悪いし邪魔なので全然外す。神の信徒なので半面の仮面。\r\n「我が神は無貌にも関わらず前が見えている……素晴らしい……俺には難しい……」\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\nHO1：山羊(ヤギ)のパン屋さん🐐🍞\r\n神を呼ぶのが目的のHO-狂信者\r\n\r\n【秘匿HO】\r\nあなたはニャルラトホテプの狂信者だ。\r\n特に教団などに所属しているわけではないが、あなたには神の意志、大いなる混沌の流れのようなものを感じ取る力がある。\r\nつい最近、神の破片が一つの場所に集まっていくのを感じた。そして心のゆくままに、このデスゲームに参加した。\r\n神はどうやら、体を六つに分けられてしまったらしい。\r\n神の体の六つの部位を集め、「ニャルラトホテプと相見える」のがあなたの目的だ。\r\n\r\n【職業技能】\r\n職業技能はルールブックから狂信者を選択し取得すること。\r\n取得技能を改変する場合はその旨をキャラクターシートに追記する\r\n\r\n■簡易用■\r\n北條 茗明（ほうじょう めいあ）(男) 職業:狂信者 年齢:32　PL:\r\nSTR:16　　DEX:12　　INT:15　ｱｲﾃﾞｱ:75\r\nCON:11　　APP:13　　POW:18　　幸 運:90\r\nSIZ:17　SAN:99　EDU:17　知 識:85\r\nH P:14　　M P:18　　回避:dex*2　　ﾀﾞﾒｰｼﾞﾎﾞｰﾅｽ:1d6\r\n――――――――――――――――――――――――――\r\n[技能]（職業技能点:340 個人技能点:150） (書式:職業/個人<成長>[その他])\r\n\r\n――――――――――――――――――――――――――\r\n[持ち物]\r\n・武器\r\n――――――――ここに記入――――――――\r\n・防具\r\n――――――――ここに記入――――――――\r\n・所持品\r\n――――――――ここに記入――――――――\r\n\r\n[プロフィール]",
+      "_updatedAt": null,
+      "_txtHash": "5e8658786b5c353a"
+    },
+    {
+      "charaId": "5571449",
+      "source": "https://charasheet.vampire-blood.net/5571449",
+      "title": "書庫ロス",
+      "name": "岩苦 紫花（いわにが しばな）",
+      "job": "図書館員",
+      "age": "36",
+      "sex": "男",
+      "origin": "",
+      "tags": [
+        "遺伝子の探索者"
+      ],
+      "imageId": null,
+      "stats": {
+        "STR": 9,
+        "CON": 18,
+        "POW": 15,
+        "DEX": 18,
+        "APP": 9,
+        "SIZ": 14,
+        "INT": 15,
+        "EDU": 16,
+        "HP": 16,
+        "MP": 15,
+        "SAN_current": 75,
+        "SAN_max": 79,
+        "アイデア": 75,
+        "幸運": 75,
+        "知識": 80,
+        "DB": "0"
+      },
+      "skills": [
+        {
+          "name": "回避",
+          "subname": null,
+          "value": 80,
+          "initial": 36,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 36,
+            "job": 39,
+            "interest": 0,
+            "growth": 5,
+            "other": 0
+          }
+        },
+        {
+          "name": "キック",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "組み付き",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "こぶし（パンチ）",
+          "subname": "パンチ",
+          "value": 50,
+          "initial": 50,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true
+        },
+        {
+          "name": "頭突き",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "投擲",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "マーシャルアーツ",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "拳銃",
+          "subname": null,
+          "value": 75,
+          "initial": 20,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 20,
+            "job": 25,
+            "interest": 0,
+            "growth": 0,
+            "other": 30
+          }
+        },
+        {
+          "name": "サブマシンガン",
+          "subname": null,
+          "value": 50,
+          "initial": 15,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 35
+          }
+        },
+        {
+          "name": "ショットガン",
+          "subname": null,
+          "value": 50,
+          "initial": 30,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 30,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 20
+          }
+        },
+        {
+          "name": "マシンガン",
+          "subname": null,
+          "value": 50,
+          "initial": 15,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 35
+          }
+        },
+        {
+          "name": "ライフル",
+          "subname": null,
+          "value": 50,
+          "initial": 25,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "戦闘系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 25
+          }
+        },
+        {
+          "name": "応急手当",
+          "subname": null,
+          "value": 33,
+          "initial": 30,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 30,
+            "job": 0,
+            "interest": 0,
+            "growth": 3,
+            "other": 0
+          }
+        },
+        {
+          "name": "鍵開け",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "隠す",
+          "subname": null,
+          "value": 15,
+          "initial": 15,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "隠れる",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "聞き耳",
+          "subname": null,
+          "value": 50,
+          "initial": 25,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 25,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "忍び歩き",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "写真術",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "精神分析",
+          "subname": null,
+          "value": 74,
+          "initial": 1,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 73,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "追跡",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "登攀",
+          "subname": null,
+          "value": 40,
+          "initial": 40,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 40,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "図書館",
+          "subname": null,
+          "value": 75,
+          "initial": 25,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 50,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "目星",
+          "subname": null,
+          "value": 70,
+          "initial": 25,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "探索系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 45,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "運転",
+          "subname": null,
+          "value": 20,
+          "initial": 20,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 20,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "機械修理",
+          "subname": null,
+          "value": 80,
+          "initial": 20,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 20,
+            "job": 60,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "重機械操作",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "乗馬",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "水泳",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "製作",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "操縦",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "跳躍",
+          "subname": null,
+          "value": 25,
+          "initial": 25,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 25,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "電気修理",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "ナビゲート",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "変装",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "行動系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "言いくるめ",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "信用",
+          "subname": null,
+          "value": 70,
+          "initial": 15,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 55,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "説得",
+          "subname": null,
+          "value": 15,
+          "initial": 15,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 15,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "値切り",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "母国語",
+          "subname": null,
+          "value": 80,
+          "initial": 80,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "交渉系",
+          "known": true,
+          "breakdown": {
+            "initial": 80,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "医学",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "オカルト",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "化学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "クトゥルフ神話",
+          "subname": null,
+          "value": 20,
+          "initial": 0,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 0,
+            "job": 20,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "芸術",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "経理",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "考古学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "コンピューター",
+          "subname": null,
+          "value": 50,
+          "initial": 1,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 42,
+            "interest": 7,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "心理学",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "人類学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "生物学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "地質学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "電子工学",
+          "subname": null,
+          "value": 50,
+          "initial": 1,
+          "hasCheck": true,
+          "isAllocated": true,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 49,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "天文学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "博物学",
+          "subname": null,
+          "value": 10,
+          "initial": 10,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 10,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "物理学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "法律",
+          "subname": null,
+          "value": 5,
+          "initial": 5,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 5,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "薬学",
+          "subname": null,
+          "value": 1,
+          "initial": 1,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 1,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        },
+        {
+          "name": "歴史",
+          "subname": null,
+          "value": 20,
+          "initial": 20,
+          "hasCheck": false,
+          "isAllocated": false,
+          "category": "知識系",
+          "known": true,
+          "breakdown": {
+            "initial": 20,
+            "job": 0,
+            "interest": 0,
+            "growth": 0,
+            "other": 0
+          }
+        }
+      ],
+      "rawText": "﻿タイトル：書庫ロス\r\n\r\nキャラクター名：岩苦 紫花（いわにが しばな）\r\n職業：図書館員\r\n年齢：36 / 性別：男\r\n出身：\r\n髪の色：赤紫系 / 瞳の色：深い青 / 肌の色：白め\r\n身長：178\r\n体重：軽め\r\n\r\n■能力値■\r\nHP：16\r\nMP：15\r\nSAN：75/79\r\n\r\n　　　　 STR　 CON　 POW　 DEX　 APP　 SIZ　 INT　 EDU　 HP　 MP\r\n作成時　　 9　　18　　15　　18　　 9　　14　　15　　16　　16　　15\r\n成長等\r\n他修正\r\n=合計=　　 9　　18　　15　　18　　 9　　14　　15　　16　　16　　15\r\n\r\n■技能■\r\n\r\n------------------------ 戦闘系技能 ------------------------\r\n習得/名前　　　　　　 現在値　習得/名前　　　 現在値　習得/名前　　　　　 現在値\r\n●《回避》　　　　　　80％　　　《キック》　　25％　　　《組み付き》　　　25％\r\n　《こぶし（パンチ）》50％　　　《頭突き》　　10％　　　《投擲》　　　　　25％\r\n　《マーシャルアーツ》1％　　 ●《拳銃》　　　75％　　●《サブマシンガン》50％\r\n●《ショットガン》　　50％　　●《マシンガン》50％　　●《ライフル》　　　50％\r\n\r\n\r\n------------------------ 探索系技能 ------------------------\r\n習得/名前　　 現在値　習得/名前　　 現在値　習得/名前　　 現在値\r\n●《応急手当》33％　　　《鍵開け》　1％　　　 《隠す》　　15％\r\n　《隠れる》　10％　　●《聞き耳》　50％　　　《忍び歩き》10％\r\n　《写真術》　10％　　●《精神分析》74％　　　《追跡》　　10％\r\n　《登攀》　　40％　　●《図書館》　75％　　●《目星》　　70％\r\n\r\n\r\n------------------------ 行動系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　 現在値\r\n　《運転》　　　20％　　●《機械修理》80％　　　《重機械操作》1％\r\n　《乗馬》　　　5％　　　 《水泳》　　25％　　　《製作()》　　5％\r\n　《操縦()》　　1％　　　 《跳躍》　　25％　　　《電気修理》　10％\r\n　《ナビゲート》10％　　　《変装》　　1％　　　 《》　　　　　％\r\n\r\n\r\n------------------------ 交渉系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前 現在値\r\n　《言いくるめ》5％　　 ●《信用》　　70％　　　《説得》15％\r\n　《値切り》　　5％　　　 《母国語()》80％　　　《》　　％\r\n\r\n\r\n------------------------ 知識系技能 ------------------------\r\n習得/名前　　　　　 現在値　習得/名前　　　　　 現在値　習得/名前　 現在値\r\n　《医学》　　　　　5％　　　 《オカルト》　　　5％　　　 《化学》　1％\r\n●《クトゥルフ神話》20％　　　《芸術()》　　　　5％　　　 《経理》　10％\r\n　《考古学》　　　　1％　　 ●《コンピューター》50％　　　《心理学》5％\r\n　《人類学》　　　　1％　　　 《生物学》　　　　1％　　　 《地質学》1％\r\n●《電子工学》　　　50％　　　《天文学》　　　　1％　　　 《博物学》10％\r\n　《物理学》　　　　1％　　　 《法律》　　　　　5％　　　 《薬学》　1％\r\n　《歴史》　　　　　20％　　　《》　　　　　　　％　　　　《》　　　％\r\n\r\n\r\n■戦闘■\r\n\r\nダメージボーナス：0\r\n名称　成功率　ダメージ　射程　　攻撃回数　装弾数　耐久力　/ 備考\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n\r\n\r\n■所持品■\r\n名称　　　　　単価　個数　価格　備考\r\nマルチツール　　　　1　　 0　　 便利！ツールベルト持ち込み難しそうな時とかでも大体これくらいはポッケ入れてる。\r\nツールベルト　　　　1　　 0　　 図書館施設の補修用。工具類提げてる。簡易補修くらいは自力でやりがち。\r\n　　　　　　　　　　1　　 0\r\n　　　　　　　　　　1　　 0\r\n\r\n=所持品合計=　　　　　0\r\n\r\n所持金\r\n預金・借金\r\n\r\n■その他■\r\n\r\nメモ：\r\n・6-7　不屈の精神力：CON×2に成功で次R戦闘復帰可能\r\n・3-5　銃火器の達人：銃火器技能の基本成功率50%\r\n\r\n職業Pt　EDU×10+CON×10で340\r\n本職としては司書……ではなく研究員の側面のが強いので図書館よりもそっちのが高め\r\n\r\n⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘\r\n\r\n「俺、岩苦 紫花。好きに呼んでね」\r\n「丁寧に時間をかければ完璧な仕事はこなせるものだから。あとはそこからどれだけ短縮できるか……腕の見せどころだね。頑張ろう」\r\n「あ\"～～ッ♡　マジで混血児ちゃんたち激エロすぎる……♡　身体が変化したての骨格が歪み始めてる所とか本当に興奮する……ちんこ擦りつけたい……♡」\r\n\r\n俺/〇〇さん(名前)、〇〇（名前）\r\n\r\n⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘\r\n\r\n今回のお花：イワニガナ（ジシバリ）\r\n\r\n穏やかそうな男性。雰囲気的にはのんびりほんわりタイプ。基本穏やかで優しい。あんまり焦ってる所を見ない。\r\nとはいえ仕事の面では優秀。同僚や上司からの評価も良い方。多少の無理（現地視察員としての参加）を通せる程度には普段の態度は良い。\r\n\r\nそれもこれも全て己の欲のためである。\r\n基本的に身体構造の変化や造形の変化に対してのでかい性癖がある。状態変化トラップダンジョンとかで抜いてる。大枠でいえば身体改造やらコントーションとかも好き。更に広くいえば成長期なども該当するが、正直深きものの混血児とかに比べたら全然……\r\n神話生物でも抜けるタイプだけど、やっぱ混血児とか中途半端に成り代わりかけの状態とかの方が興奮する。今回のお仕事、最高～！間近で見れる環境、最高～！\r\n\r\n仕事と趣味の混同が酷い。趣味のために仕事をしている。流石に表には出さないものの、私利私欲のために職場も利用する程度には公私混同している。財団の厄介研究員くらいの気持ちでいます。\r\n仕事自体は真面目にやる（またこういう機会が将来あるかもしれないのに辞めさせられたら勿体ないので……）が、それはそれ、これはこれ。今回辞めさせられても後悔しないくらいには今後のオカズ確保したいな～と思って臨んでいます。\r\n\r\nこんな性癖なので他PC達への好感度はデフォでバリ高。普段は人好きのするお兄さんみたいな顔をして過ごしています。\r\n特に同期のほさんとは普通に仲良くもしていた。その目線はちょっと……まぁ……でしたが……自分の力は弱いので頼りにはしていました。まぁ……抜いたことくらいありそうですけど……\r\n→蓋開けてみたらそんなレベルじゃなくて草や。ヤりまくってました。\r\n\r\n\r\nわざわざ今回の為に顔を整形してたら気持ち悪いなと思ったので年齢は36です。見た目年齢は26くらい！\r\n\r\n■簡易用■\r\n岩苦 紫花（いわにが しばな）(男) 職業:図書館員 年齢:36　PL:\r\nSTR:9　　DEX:18　　INT:15　ｱｲﾃﾞｱ:75\r\nCON:18　　APP:9　　POW:15　　幸 運:75\r\nSIZ:14　SAN:79　EDU:16　知 識:80\r\nH P:16　　M P:15　　回避:dex*2　　ﾀﾞﾒｰｼﾞﾎﾞｰﾅｽ:0\r\n――――――――――――――――――――――――――\r\n[技能]（職業技能点:340 個人技能点:150） (書式:職業/個人<成長>[その他])\r\n\r\n――――――――――――――――――――――――――\r\n[持ち物]\r\n・武器\r\n――――――――ここに記入――――――――\r\n・防具\r\n――――――――ここに記入――――――――\r\n・所持品\r\n――――――――ここに記入――――――――\r\n\r\n[プロフィール]",
+      "_updatedAt": null,
+      "_txtHash": "686cf2f46d16733e"
+    },
+    {
       "charaId": "5562717",
       "source": "https://charasheet.vampire-blood.net/5562717",
       "title": "みさきかん",
@@ -1052,1039 +3145,6 @@
       "rawText": "﻿タイトル：みさきかん\r\n\r\nキャラクター名：門妙 心\r\n職業：探偵\r\n年齢：36 / 性別：男\r\n出身：アメリカ\r\n髪の色：白 / 瞳の色：赤紫 / 肌の色：悪い\r\n身長：174\r\n体重：それなり\r\n\r\n■能力値■\r\nHP：13\r\nMP：13\r\nSAN：65/98\r\n\r\n　　　　 STR　 CON　 POW　 DEX　 APP　 SIZ　 INT　 EDU　 HP　 MP\r\n作成時　　17　　12　　15　　 5　　12　　14　　15　　18　　13　　13\r\n成長等　　　　　　　　-2　　 1　　　　　　　　　　　 1\r\n他修正\r\n=合計=　　17　　12　　13　　 6　　12　　14　　15　　19　　13　　13\r\n\r\n■技能■\r\n\r\n------------------------ 戦闘系技能 ------------------------\r\n習得/名前　　　　　　 現在値　習得/名前　　　 現在値　習得/名前　　　　　 現在値\r\n●《回避》　　　　　　77％　　　《キック》　　25％　　　《組み付き》　　　25％\r\n　《こぶし（パンチ）》50％　　　《頭突き》　　10％　　●《投擲》　　　　　75％\r\n　《マーシャルアーツ》1％　　　 《拳銃》　　　20％　　　《サブマシンガン》15％\r\n　《ショットガン》　　30％　　　《マシンガン》15％　　　《ライフル》　　　25％\r\n\r\n\r\n------------------------ 探索系技能 ------------------------\r\n習得/名前　　 現在値　習得/名前　　 現在値　習得/名前　　 現在値\r\n　《応急手当》30％　　●《鍵開け》　76％　　　《隠す》　　15％\r\n　《隠れる》　10％　　●《聞き耳》　70％　　　《忍び歩き》10％\r\n●《写真術》　37％　　　《精神分析》1％　　 ●《追跡》　　70％\r\n　《登攀》　　40％　　●《図書館》　70％　　●《目星》　　72％\r\n\r\n\r\n------------------------ 行動系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　 現在値\r\n　《運転》　　　20％　　　《機械修理》20％　　　《重機械操作》1％\r\n　《乗馬》　　　5％　　　 《水泳》　　25％　　　《製作()》　　5％\r\n　《操縦()》　　1％　　　 《跳躍》　　25％　　　《電気修理》　10％\r\n　《ナビゲート》10％　　　《変装》　　1％　　　 《》　　　　　％\r\n\r\n\r\n------------------------ 交渉系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　　　　　　 現在値\r\n●《言いくるめ》70％　　　《信用》　　15％　　　《説得》　　　　　　　　15％\r\n　《値切り》　　5％　　　 《母国語()》95％　　●《その他の言語(日本語)》74％\r\n\r\n\r\n------------------------ 知識系技能 ------------------------\r\n習得/名前　　　　　 現在値　習得/名前　　　　　 現在値　習得/名前　 現在値\r\n●《医学》　　　　　11％　　　《オカルト》　　　5％　　　 《化学》　1％\r\n●《クトゥルフ神話》1％　　　 《芸術()》　　　　5％　　　 《経理》　10％\r\n　《考古学》　　　　1％　　　 《コンピューター》1％　　 ●《心理学》30％\r\n　《人類学》　　　　1％　　　 《生物学》　　　　1％　　　 《地質学》1％\r\n　《電子工学》　　　1％　　　 《天文学》　　　　1％　　　 《博物学》10％\r\n　《物理学》　　　　1％　　　 《法律》　　　　　5％　　　 《薬学》　1％\r\n　《歴史》　　　　　20％　　　《》　　　　　　　％　　　　《》　　　％\r\n\r\n\r\n■戦闘■\r\n\r\nダメージボーナス：1d4\r\n名称　成功率　ダメージ　射程　　攻撃回数　装弾数　耐久力　/ 備考\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n\r\n\r\n■所持品■\r\n名称　単価　個数　価格　備考\r\n　　　　　　1　　 0\r\n　　　　　　1　　 0\r\n　　　　　　1　　 0\r\n　　　　　　1　　 0\r\n\r\n=所持品合計=　　　　　0\r\n\r\n所持金\r\n預金・借金\r\n\r\n■その他■\r\n\r\nメモ：\r\n特徴表\r\n・1-7　勉強家\r\n　↳EDU+1\r\n・3-2　暗黒の祖先（影響力96、追加Pt：10）（今回適用無し。振り分けする場合は言いくるめに+10とする）\r\n　↳邪悪な存在の系譜　一応門妙の家系としてはシュブ系の家系\r\n\r\n職業技能の修正点\r\n・心理学→その他の言語（日本語）に変更\r\n　日本で探偵をしているため変更。人の心分からないので心理学なし。\r\n\r\n傷の位置\r\n左の腹から腰骨にかけての辺り　鼠径部付近\r\n\r\nｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰ\r\n\r\n米国での名前はハァツ・キドナ。帰化名が門妙 心。\r\n日本人の血が強いクォーター。15歳までアメリカで暮らしており、そこから日本に住んでいた親戚に引き取られ、齢32の頃に帰化した。\r\n帰化名と元の名前（通称）を言い様に使い分けてる。名乗りがまちまち。\r\n\r\n日本に来てからは地方の田舎で暮らしていたが、現在は都心で一人暮らし中。\r\n日本に引き取ってくれた親戚の死後に遺産が転がり込んできたため、細々と探偵業をしながら過ごしている。\r\n無名だし才能ややる気に溢れていると言うわけでもないが、それなりに暮らせる程度には稼ぎは得られている。\r\n仕事を続けてる理由の9割は自分の欲の下支えである。\r\n\r\n日本のサブカル文化が好き。オタク文化も結構好き。漫画を読んだりアニメを見たり……\r\n趣味で写真をよく撮る。かつては写真家を志したこともあったが、好きな物を仕事にすると後々きつくなる、と思って辞めた。\r\n\r\n性格は良い……ように見せている。上面が良いとする。中身の性格は悪い。正確には「人を人と思ってない」が正しい。\r\nよく世間的に想像される「ゲーム脳」の人。エロゲの主人公脳。エロイな～、か、興味ないな～、かの二択になりがち。他人の感情の機微に興味がないが、最低限真似る程度の事はしようとする。\r\nセックスしてる時に語彙がキショくなるタイプの人。\r\n生温い血肉が好き。これはこの家系の生まれつきの気質。粘膜も好き。ぬるついたものが好き。\r\n\r\n性犯罪者。まだバレてないだけの人。探偵業の過程で依頼された相手または依頼者のみをターゲットにしている。加虐嗜好。\r\n基本的に非合意睡眠姦。家に侵入して眠剤を盛る方。\r\nまた、バレた場合に脅したら泣き寝入りしてくれそうな相手が中心。男も女も関係なし。比較的女の方が膂力がザコだから＆妊娠の可能性を踏まえて女を狙いがち。\r\nハメ撮り好き。今までのレイプ被害者の動画や写真がローカルで色々残っている。\r\n睡眠姦ばっかやってるのは後々孕んだ時の相手の嫌悪と絶望の顔を考えるとクソ興奮するから。性格が大変悪い。\r\n現時点で被疑者にあげられたことや前科がついたことはない。\r\n\r\n\r\n\r\n\r\nｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰ\r\n【AF】白紙のメモ\r\n何も書かれていない白い紙。所持している間探索者たちの＜SIN＞が効果を発揮する。\r\n逆に言えば、この紙を捨ててしまえば探索者たちのSINは効果を失う。\r\nｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰ\r\n\r\n【HO3】探偵\r\n貴方は探偵だ。才能の有無は自由だし、有名でも、そうでなくても構わない。やる気もあってもなくても構わない。\r\n\r\n【不思議な手紙】\r\nある日あなたに手紙が届く。「今この館で殺人事件が起きている。どうかこの館に来てほしい。事件を解決して見せてくれ！一人も探偵がいないなんてつまらないだろう？待っているよ！館の君の部屋に、ヒントを置いておくね。」\r\n手紙を見た貴方はなんだか妙な引っ掛かりを覚え、館を訪れることにした。\r\n\r\n【傷】\r\n貴方は体に「傷」が生まれた。傷は花の模様をしている。真っ黒で、毒々しいこの傷口は、痛みもなければ流血もないのだが…貴方は漠然とこの傷を隠さねばならない、と考えている。この傷は、他人に知られてはならない。\r\n＜傷の位置＞をシナリオ開始までに決定しておいてください。（花についてはまだ調べていないため種類はわからない）\r\nまた、その傷が見えないように、衣服などで覆い隠してください。（例：手→手袋 太もも→スボン／包帯などで覆うなども可能）\r\n\r\n【推奨】\r\n英語／鍵開け　など（全て取得する必要はない）\r\n\r\n▼目標（達成した場合は生還時に追加報酬）\r\n・『連続殺人鬼』を見つけ出す。\r\n\r\nｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰｰ\r\n\r\nSIN 色欲：※男性限定\r\nあなたは性に奔放！強姦魔！嫌がる相手を手籠めにするのが趣味だ。\r\n館にはかわいいメイドや綺麗な主人がいるらしい。あと執事もいる。\r\n◆あなたは誰かの成功した技能を失敗に変更させることができる。\r\n◆変更させた回数だけ、幸運の値が 5％ずつ減少する。0 になった場合は能力が使えなくなる。\r\n\r\nsin：あなたは誰かと二人きりになった場合強姦行為を行う\r\nまた、貴方は自分と同じ\" 匂い\" の人物には発情しない。\r\n匂い=SIN、つまり、色欲を司る人間がいた場合、貴方はその人物だけは襲わない。\r\n\r\nSINハウスルール\r\n部屋とされる場所でSIN色欲以外のPC/NPCと2人きりになった場合に強制発症。廊下、エントランス、屋外…等の広い場所はノーカウント。\r\n相手が抵抗しない場合は自動成功で強姦可能。抵抗する場合はSTR対抗が発生する。色欲勝利で強姦成功となる。\r\n\r\nまた、未遂で終わった場合も「性的に襲いかかってきた」ことは相手に伝わるものとする。\r\n\r\n■簡易用■\r\n門妙 心(男) 職業:探偵 年齢:36　PL:\r\nSTR:17　　DEX:6　　INT:15　ｱｲﾃﾞｱ:75\r\nCON:12　　APP:12　　POW:13　　幸 運:65\r\nSIZ:14　SAN:98　EDU:19　知 識:95\r\nH P:13　　M P:13　　回避:dex*2　　ﾀﾞﾒｰｼﾞﾎﾞｰﾅｽ:1d4\r\n――――――――――――――――――――――――――\r\n[技能]（職業技能点:380 個人技能点:150） (書式:職業/個人<成長>[その他])\r\n\r\n――――――――――――――――――――――――――\r\n[持ち物]\r\n・武器\r\n――――――――ここに記入――――――――\r\n・防具\r\n――――――――ここに記入――――――――\r\n・所持品\r\n――――――――ここに記入――――――――\r\n\r\n[プロフィール]",
       "_updatedAt": null,
       "_txtHash": "bf465f849f9f055e"
-    },
-    {
-      "charaId": "5571449",
-      "source": "https://charasheet.vampire-blood.net/5571449",
-      "title": "書庫ロス",
-      "name": "岩苦 紫花（いわにが しばな）",
-      "job": "図書館員",
-      "age": "36",
-      "sex": "男",
-      "origin": "",
-      "tags": [
-        "遺伝子の探索者"
-      ],
-      "imageId": null,
-      "stats": {
-        "STR": 9,
-        "CON": 18,
-        "POW": 15,
-        "DEX": 18,
-        "APP": 9,
-        "SIZ": 14,
-        "INT": 15,
-        "EDU": 16,
-        "HP": 16,
-        "MP": 15,
-        "SAN_current": 75,
-        "SAN_max": 79,
-        "アイデア": 75,
-        "幸運": 75,
-        "知識": 80,
-        "DB": "0"
-      },
-      "skills": [
-        {
-          "name": "回避",
-          "subname": null,
-          "value": 80,
-          "initial": 36,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 36,
-            "job": 39,
-            "interest": 0,
-            "growth": 5,
-            "other": 0
-          }
-        },
-        {
-          "name": "キック",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "組み付き",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "こぶし（パンチ）",
-          "subname": "パンチ",
-          "value": 50,
-          "initial": 50,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true
-        },
-        {
-          "name": "頭突き",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "投擲",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "マーシャルアーツ",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "拳銃",
-          "subname": null,
-          "value": 75,
-          "initial": 20,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 20,
-            "job": 25,
-            "interest": 0,
-            "growth": 0,
-            "other": 30
-          }
-        },
-        {
-          "name": "サブマシンガン",
-          "subname": null,
-          "value": 50,
-          "initial": 15,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 35
-          }
-        },
-        {
-          "name": "ショットガン",
-          "subname": null,
-          "value": 50,
-          "initial": 30,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 30,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 20
-          }
-        },
-        {
-          "name": "マシンガン",
-          "subname": null,
-          "value": 50,
-          "initial": 15,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 35
-          }
-        },
-        {
-          "name": "ライフル",
-          "subname": null,
-          "value": 50,
-          "initial": 25,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 25
-          }
-        },
-        {
-          "name": "応急手当",
-          "subname": null,
-          "value": 33,
-          "initial": 30,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 30,
-            "job": 0,
-            "interest": 0,
-            "growth": 3,
-            "other": 0
-          }
-        },
-        {
-          "name": "鍵開け",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "隠す",
-          "subname": null,
-          "value": 15,
-          "initial": 15,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "隠れる",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "聞き耳",
-          "subname": null,
-          "value": 50,
-          "initial": 25,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 25,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "忍び歩き",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "写真術",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "精神分析",
-          "subname": null,
-          "value": 74,
-          "initial": 1,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 73,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "追跡",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "登攀",
-          "subname": null,
-          "value": 40,
-          "initial": 40,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 40,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "図書館",
-          "subname": null,
-          "value": 75,
-          "initial": 25,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 50,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "目星",
-          "subname": null,
-          "value": 70,
-          "initial": 25,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 45,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "運転",
-          "subname": null,
-          "value": 20,
-          "initial": 20,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 20,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "機械修理",
-          "subname": null,
-          "value": 80,
-          "initial": 20,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 20,
-            "job": 60,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "重機械操作",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "乗馬",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "水泳",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "製作",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "操縦",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "跳躍",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "電気修理",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "ナビゲート",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "変装",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "言いくるめ",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "信用",
-          "subname": null,
-          "value": 70,
-          "initial": 15,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 55,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "説得",
-          "subname": null,
-          "value": 15,
-          "initial": 15,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "値切り",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "母国語",
-          "subname": null,
-          "value": 80,
-          "initial": 80,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 80,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "医学",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "オカルト",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "化学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "クトゥルフ神話",
-          "subname": null,
-          "value": 20,
-          "initial": 0,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 0,
-            "job": 20,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "芸術",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "経理",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "考古学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "コンピューター",
-          "subname": null,
-          "value": 50,
-          "initial": 1,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 42,
-            "interest": 7,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "心理学",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "人類学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "生物学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "地質学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "電子工学",
-          "subname": null,
-          "value": 50,
-          "initial": 1,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 49,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "天文学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "博物学",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "物理学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "法律",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "薬学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "歴史",
-          "subname": null,
-          "value": 20,
-          "initial": 20,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 20,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        }
-      ],
-      "rawText": "﻿タイトル：書庫ロス\r\n\r\nキャラクター名：岩苦 紫花（いわにが しばな）\r\n職業：図書館員\r\n年齢：36 / 性別：男\r\n出身：\r\n髪の色：赤紫系 / 瞳の色：深い青 / 肌の色：白め\r\n身長：178\r\n体重：軽め\r\n\r\n■能力値■\r\nHP：16\r\nMP：15\r\nSAN：75/79\r\n\r\n　　　　 STR　 CON　 POW　 DEX　 APP　 SIZ　 INT　 EDU　 HP　 MP\r\n作成時　　 9　　18　　15　　18　　 9　　14　　15　　16　　16　　15\r\n成長等\r\n他修正\r\n=合計=　　 9　　18　　15　　18　　 9　　14　　15　　16　　16　　15\r\n\r\n■技能■\r\n\r\n------------------------ 戦闘系技能 ------------------------\r\n習得/名前　　　　　　 現在値　習得/名前　　　 現在値　習得/名前　　　　　 現在値\r\n●《回避》　　　　　　80％　　　《キック》　　25％　　　《組み付き》　　　25％\r\n　《こぶし（パンチ）》50％　　　《頭突き》　　10％　　　《投擲》　　　　　25％\r\n　《マーシャルアーツ》1％　　 ●《拳銃》　　　75％　　●《サブマシンガン》50％\r\n●《ショットガン》　　50％　　●《マシンガン》50％　　●《ライフル》　　　50％\r\n\r\n\r\n------------------------ 探索系技能 ------------------------\r\n習得/名前　　 現在値　習得/名前　　 現在値　習得/名前　　 現在値\r\n●《応急手当》33％　　　《鍵開け》　1％　　　 《隠す》　　15％\r\n　《隠れる》　10％　　●《聞き耳》　50％　　　《忍び歩き》10％\r\n　《写真術》　10％　　●《精神分析》74％　　　《追跡》　　10％\r\n　《登攀》　　40％　　●《図書館》　75％　　●《目星》　　70％\r\n\r\n\r\n------------------------ 行動系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　 現在値\r\n　《運転》　　　20％　　●《機械修理》80％　　　《重機械操作》1％\r\n　《乗馬》　　　5％　　　 《水泳》　　25％　　　《製作()》　　5％\r\n　《操縦()》　　1％　　　 《跳躍》　　25％　　　《電気修理》　10％\r\n　《ナビゲート》10％　　　《変装》　　1％　　　 《》　　　　　％\r\n\r\n\r\n------------------------ 交渉系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前 現在値\r\n　《言いくるめ》5％　　 ●《信用》　　70％　　　《説得》15％\r\n　《値切り》　　5％　　　 《母国語()》80％　　　《》　　％\r\n\r\n\r\n------------------------ 知識系技能 ------------------------\r\n習得/名前　　　　　 現在値　習得/名前　　　　　 現在値　習得/名前　 現在値\r\n　《医学》　　　　　5％　　　 《オカルト》　　　5％　　　 《化学》　1％\r\n●《クトゥルフ神話》20％　　　《芸術()》　　　　5％　　　 《経理》　10％\r\n　《考古学》　　　　1％　　 ●《コンピューター》50％　　　《心理学》5％\r\n　《人類学》　　　　1％　　　 《生物学》　　　　1％　　　 《地質学》1％\r\n●《電子工学》　　　50％　　　《天文学》　　　　1％　　　 《博物学》10％\r\n　《物理学》　　　　1％　　　 《法律》　　　　　5％　　　 《薬学》　1％\r\n　《歴史》　　　　　20％　　　《》　　　　　　　％　　　　《》　　　％\r\n\r\n\r\n■戦闘■\r\n\r\nダメージボーナス：0\r\n名称　成功率　ダメージ　射程　　攻撃回数　装弾数　耐久力　/ 備考\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n\r\n\r\n■所持品■\r\n名称　　　　　単価　個数　価格　備考\r\nマルチツール　　　　1　　 0　　 便利！ツールベルト持ち込み難しそうな時とかでも大体これくらいはポッケ入れてる。\r\nツールベルト　　　　1　　 0　　 図書館施設の補修用。工具類提げてる。簡易補修くらいは自力でやりがち。\r\n　　　　　　　　　　1　　 0\r\n　　　　　　　　　　1　　 0\r\n\r\n=所持品合計=　　　　　0\r\n\r\n所持金\r\n預金・借金\r\n\r\n■その他■\r\n\r\nメモ：\r\n・6-7　不屈の精神力：CON×2に成功で次R戦闘復帰可能\r\n・3-5　銃火器の達人：銃火器技能の基本成功率50%\r\n\r\n職業Pt　EDU×10+CON×10で340\r\n本職としては司書……ではなく研究員の側面のが強いので図書館よりもそっちのが高め\r\n\r\n⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘\r\n\r\n「俺、岩苦 紫花。好きに呼んでね」\r\n「丁寧に時間をかければ完璧な仕事はこなせるものだから。あとはそこからどれだけ短縮できるか……腕の見せどころだね。頑張ろう」\r\n「あ\"～～ッ♡　マジで混血児ちゃんたち激エロすぎる……♡　身体が変化したての骨格が歪み始めてる所とか本当に興奮する……ちんこ擦りつけたい……♡」\r\n\r\n俺/〇〇さん(名前)、〇〇（名前）\r\n\r\n⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘\r\n\r\n今回のお花：イワニガナ（ジシバリ）\r\n\r\n穏やかそうな男性。雰囲気的にはのんびりほんわりタイプ。基本穏やかで優しい。あんまり焦ってる所を見ない。\r\nとはいえ仕事の面では優秀。同僚や上司からの評価も良い方。多少の無理（現地視察員としての参加）を通せる程度には普段の態度は良い。\r\n\r\nそれもこれも全て己の欲のためである。\r\n基本的に身体構造の変化や造形の変化に対してのでかい性癖がある。状態変化トラップダンジョンとかで抜いてる。大枠でいえば身体改造やらコントーションとかも好き。更に広くいえば成長期なども該当するが、正直深きものの混血児とかに比べたら全然……\r\n神話生物でも抜けるタイプだけど、やっぱ混血児とか中途半端に成り代わりかけの状態とかの方が興奮する。今回のお仕事、最高～！間近で見れる環境、最高～！\r\n\r\n仕事と趣味の混同が酷い。趣味のために仕事をしている。流石に表には出さないものの、私利私欲のために職場も利用する程度には公私混同している。財団の厄介研究員くらいの気持ちでいます。\r\n仕事自体は真面目にやる（またこういう機会が将来あるかもしれないのに辞めさせられたら勿体ないので……）が、それはそれ、これはこれ。今回辞めさせられても後悔しないくらいには今後のオカズ確保したいな～と思って臨んでいます。\r\n\r\nこんな性癖なので他PC達への好感度はデフォでバリ高。普段は人好きのするお兄さんみたいな顔をして過ごしています。\r\n特に同期のほさんとは普通に仲良くもしていた。その目線はちょっと……まぁ……でしたが……自分の力は弱いので頼りにはしていました。まぁ……抜いたことくらいありそうですけど……\r\n\r\nわざわざ今回の為に顔を整形してたら気持ち悪いなと思ったので年齢は36です。見た目年齢は26くらい！\r\n\r\n■簡易用■\r\n岩苦 紫花（いわにが しばな）(男) 職業:図書館員 年齢:36　PL:\r\nSTR:9　　DEX:18　　INT:15　ｱｲﾃﾞｱ:75\r\nCON:18　　APP:9　　POW:15　　幸 運:75\r\nSIZ:14　SAN:79　EDU:16　知 識:80\r\nH P:16　　M P:15　　回避:dex*2　　ﾀﾞﾒｰｼﾞﾎﾞｰﾅｽ:0\r\n――――――――――――――――――――――――――\r\n[技能]（職業技能点:340 個人技能点:150） (書式:職業/個人<成長>[その他])\r\n\r\n――――――――――――――――――――――――――\r\n[持ち物]\r\n・武器\r\n――――――――ここに記入――――――――\r\n・防具\r\n――――――――ここに記入――――――――\r\n・所持品\r\n――――――――ここに記入――――――――\r\n\r\n[プロフィール]",
-      "_updatedAt": null,
-      "_txtHash": "175ff271547823b3"
     },
     {
       "charaId": "5571176",
@@ -6295,1066 +7355,6 @@
       "rawText": "﻿タイトル：ぞさる\r\n\r\nキャラクター名：呻ら不 千桃瀬（すたらず ちとせ）\r\n職業：\r\n年齢：18 / 性別：女\r\n出身：日本\r\n髪の色：ピンク / 瞳の色：水色 / 肌の色：\r\n身長：151\r\n体重：軽い\r\n\r\n■能力値■\r\nHP：12\r\nMP：16\r\nSAN：87/87\r\n\r\n　　　　 STR　 CON　 POW　 DEX　 APP　 SIZ　 INT　 EDU　 HP　 MP\r\n作成時　　15　　14　　16　　15　　14　　10　　10　　15　　12　　16\r\n成長等\r\n他修正\r\n=合計=　　15　　14　　16　　15　　14　　10　　10　　15　　12　　16\r\n\r\n■技能■\r\n\r\n------------------------ 戦闘系技能 ------------------------\r\n習得/名前　　　　　　 現在値　習得/名前　　　 現在値　習得/名前　　　　　 現在値\r\n●《回避》　　　　　　60％　　●《キック》　　30％　　　《組み付き》　　　25％\r\n●《こぶし（パンチ）》60％　　　《頭突き》　　10％　　　《投擲》　　　　　25％\r\n●《マーシャルアーツ》60％　　　《拳銃》　　　20％　　　《サブマシンガン》15％\r\n　《ショットガン》　　30％　　　《マシンガン》15％　　　《ライフル》　　　25％\r\n\r\n\r\n------------------------ 探索系技能 ------------------------\r\n習得/名前　　 現在値　習得/名前　　 現在値　習得/名前　　 現在値\r\n●《応急手当》60％　　●《鍵開け》　40％　　●《隠す》　　17％\r\n●《隠れる》　20％　　●《聞き耳》　46％　　　《忍び歩き》10％\r\n●《写真術》　11％　　●《精神分析》18％　　●《追跡》　　18％\r\n　《登攀》　　40％　　●《図書館》　34％　　●《目星》　　41％\r\n\r\n\r\n------------------------ 行動系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　 現在値\r\n　《運転》　　　20％　　●《機械修理》30％　　　《重機械操作》1％\r\n　《乗馬》　　　5％　　　 《水泳》　　25％　　●《製作(料理)》60％\r\n　《操縦()》　　1％　　　 《跳躍》　　25％　　●《電気修理》　20％\r\n　《ナビゲート》10％　　　《変装》　　1％　　　 《》　　　　　％\r\n\r\n\r\n------------------------ 交渉系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　　　　 現在値\r\n　《言いくるめ》5％　　 ●《信用》　　60％　　　《説得》　　　　　　15％\r\n　《値切り》　　5％　　　 《母国語()》75％　　　《他の言語（英語）》15％\r\n\r\n\r\n------------------------ 知識系技能 ------------------------\r\n習得/名前　　　　　 現在値　習得/名前　　　　　 現在値　習得/名前　　　　　　　 現在値\r\n　《医学》　　　　　5％　　　 《オカルト》　　　5％　　　 《化学》　　　　　　　1％\r\n●《クトゥルフ神話》12％　　●《芸術(清掃)》　　60％　　　《経理》　　　　　　　10％\r\n　《考古学》　　　　1％　　　 《コンピューター》1％　　 ●《心理学》　　　　　　60％\r\n　《人類学》　　　　1％　　　 《生物学》　　　　1％　　　 《地質学》　　　　　　1％\r\n　《電子工学》　　　1％　　　 《天文学》　　　　1％　　　 《博物学》　　　　　　10％\r\n　《物理学》　　　　1％　　　 《法律》　　　　　5％　　　 《薬学》　　　　　　　1％\r\n　《歴史》　　　　　20％　　●《芸術(ゴミ出し)》60％　　●《芸術（社交ダンス）》7％\r\n\r\n\r\n■戦闘■\r\n\r\nダメージボーナス：1d4\r\n名称　成功率　ダメージ　射程　　攻撃回数　装弾数　耐久力　/ 備考\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n\r\n\r\n■所持品■\r\n名称　単価　個数　価格　備考\r\n　　　　　　1　　 0\r\n　　　　　　1　　 0\r\n　　　　　　1　　 0\r\n　　　　　　1　　 0\r\n\r\n=所持品合計=　　　　　0\r\n\r\n所持金\r\n預金・借金\r\n\r\n■その他■\r\n\r\nメモ：\r\n2-1：手先が器用\r\n　→任意の製作技能の基本成功値が50%、機械修理&電気修理に+10%\r\n\r\n職業補正\r\n　→主人のそばに控えていれば、主人の言いくるめと信用に+10%のボーナスを与える。\r\n\r\n肩書：超高校級の被害者（本来は肩書：超高校級の沼女）\r\n身長：151cm\r\n体重：44kg\r\n胸囲：89.5cm（H60　アンダー62cm）\r\n\r\n✼••┈┈┈┈┈••✼••┈┈┈┈┈••✼\r\n\r\nわたし／あなた、〇〇、〇〇くん、〇〇ちゃん（名前）\r\n「わたし千桃瀬！あなたの好きに呼んでね」\r\n「かっこいい人が好きでぇ、背が高いともっと良くてぇ、わたしの事を可愛がって好き～って言ってくれる人なら何でも許せちゃうかも」\r\n「…でもぉ…あの人にもいい所は沢山あって～…ほら！誕生日もお家デートしたし！良い人なんだよ～」\r\n\r\n✼••┈┈┈┈┈••✼••┈┈┈┈┈••✼\r\n\r\n「超高校級の被害者」を名乗る女子生徒。\r\n恋と愛とかっこいい人が大好き。可愛くて長所のある子も好き。甘いものも大好き。嫌いな物は弱い人。\r\n献身的で無垢で奉仕気質の少女。色恋沙汰が大好き。恋に恋してる。恋愛話になると食いついてくる。\r\n明るくあどけなくて、気を許した相手には我儘も言う。男女分け隔てなく無邪気に甘えて、年上に気にいられたり甘やかされたりしがち。\r\n\r\n\r\nその実、本来の肩書きは「超高校級の沼女」である。\r\n表向きの理由は「可愛くないから」と、本音を言えば「こっちの方が好みの相手に警戒されないし、他の人からはヨシヨシして貰えるから～」と偽った肩書きを名乗っている。\r\n皆が記憶喪失なのをいい事に都合よく「超高校級の被害者だよ～」を名乗っている。\r\n肩書きには沼にハマらせる女、という意味での沼女だけではなく、沼男…所謂スワンプマンの意味もかかっている。\r\n恋人の周りの他の人間の長所を模倣しては、「1番」の座に成り代わる人。\r\n彼女の献身性や言動に依存して彼女1人に絞ると幻滅して相手を加害者に仕立てあげた挙句離れる。本人は「私だけにして♡」だの「私の方が使える子だよ♡」だの言ったりするが、それに従うと捨てられる。厄介女。\r\n恋人から追われる関係にはなりたくない。一生追いかけてたい。女ひとりの言動に従って他を切り捨てる程度の自我しかない恋人は要らない。もっと自由奔放で人の気持ちなんて無視して好き勝手生きて酷い事してくるような人に尽くしたい。カス性癖。\r\n特にその嗜好を明かしたりはしない関係で、友人からはよく「もう別れなよ」だの「やめといた方がいいって」などと言われるが「でもあの人にもいい所はあるし～…」だの「悪い人じゃないんだよ？」などを返す。悪い男に捕まる面倒な女テンプレートである。フラれると余計にメロって献身性増して着いてく。カス性癖。\r\n超最強のDV彼氏が欲しい。複数交際推奨派。自分を一番に据えたまま他の人間を無限に侍らせてて欲しい。カス性癖。\r\n\r\n\r\n重度のブラコン。弟大好き。よくべったりしている。距離感バグ。弟の為なら色々切り捨てられる人。そもそも好みのタイプの理想系がだいぶ弟。よく世話を焼いたり面倒見たり他力本願されたりしている。\r\n\r\n\r\n実家は本家が成己、分家が呻ら不。男は学を身につけ、女はそれを支えるタイプの家。男尊女卑気味。\r\n幼少期から弟が勉強を嫌がった時には変装して入れ替わったりしていた。\r\n弟に対しての不満などはなく、幼少期から変わらず純粋な好感の目で見ている。上手く人を使えてすごいな～\r\n\r\n‪꒦꒷ ✝︎ ❥ ------------------------- ❥ ✝︎ ꒷꒦\r\n\r\nイメソン\r\n\r\n✼ 米津玄師「IRIS OUT」\r\nhttps://www.youtube.com/watch?v=LmZD-TU96q4\r\n\r\n✼ biz×ZERA feat LOLUET「Loveit?」\r\nhttps://www.youtube.com/watch?v=uXZkGWbyvcM\r\n\r\n✽ biz×ZERA feat 超学生「ラヴィブルーム」\r\nhttps://m.youtube.com/watch?v=mjbqRzNNgMM\r\n\r\n✽ 折乃りづ「FURACH NA LOVE」\r\nhttps://youtu.be/XS8LNz4ZOkE?si=Br4xff4PZOaxsEPY\r\n\r\n꒦꒷ ✝︎ ❥ ------------------------- ❥ ✝︎ ꒷꒦\r\nAFなど\r\n\r\n・\r\n\r\n꒦꒷ ✝︎ ❥ ------------------------- ❥ ✝︎ ꒷꒦\r\n\r\n余談のメモとかそういうの\r\n\r\n・両親エリートで甘やかされがちだった弟と才能の関係で幼い頃から仕事連れ出されたりしてた姉って感じ\r\nちとせが誰かの為に働くのは比較的幼少期からずっと形成されてた\r\n\r\n・自陣の中で恋愛方面での好きなタイプは🐰🐯🐍あたり　男女関係なく性対象になる人　女の子だと🐭です\r\n恋愛云々関係なくなると自陣は皆大好き　本当は殺したくなかった　そもそも有能な子達が好きなので記憶取り戻した後も相変わらず大好き\r\n\r\n・千と万、似た果実の桃と李、時空対比で千歳（長い時間）と万里（遠い距離）　そんな感じ\r\n苗字のすたらずは　廃り者が役に立たないものだから、すたらずで役に立つものという…なんか　そんなやつです\r\n\r\n・好いた相手が苛立ってたり冷めた目したりしてるの見るとテンションあがる　カス性癖\r\n行動だけはちゃんと被害者女ヅラします　内心はめちゃくちゃ喜んでるけど\r\n\r\n・カス男が好きなだけあってヤバそうなタイミングでしれっと気配消すタイプ　相手の機嫌悪そうな時とか\r\nなので面倒そうだなツッコミ…と思うとしれっと下がります　傍観者にしれっと回る\r\n\r\n・ちとせは自分の部屋に無断滞在されても何があっても気にしません　基本人権放棄がち\r\n「へ？なんでいるの？」になるけど　雑な言いくるめで「？」て顔しながらお茶出してきちゃうタイプ\r\n\r\n・非処女　仕事のせいでとっくに無い　ハニトラが得意なのでえっちも上手い　受け攻め出来ます\r\n\r\n■簡易用■\r\n呻ら不 千桃瀬（すたらず ちとせ）(女) 職業: 年齢:18　PL:\r\nSTR:15　　DEX:15　　INT:10　ｱｲﾃﾞｱ:50\r\nCON:14　　APP:14　　POW:16　　幸 運:80\r\nSIZ:10　SAN:87　EDU:15　知 識:75\r\nH P:12　　M P:16　　回避:dex*2　　ﾀﾞﾒｰｼﾞﾎﾞｰﾅｽ:1d4\r\n――――――――――――――――――――――――――\r\n[技能]（職業技能点:300 個人技能点:100） (書式:職業/個人<成長>[その他])\r\n\r\n――――――――――――――――――――――――――\r\n[持ち物]\r\n・武器\r\n――――――――ここに記入――――――――\r\n・防具\r\n――――――――ここに記入――――――――\r\n・所持品\r\n――――――――ここに記入――――――――\r\n\r\n[プロフィール]",
       "_updatedAt": null,
       "_txtHash": "1bec2aeb9c5d571c"
-    },
-    {
-      "charaId": "5558524",
-      "source": "https://charasheet.vampire-blood.net/5558524",
-      "title": "かみあく",
-      "name": "北條 茗明（ほうじょう めいあ）",
-      "job": "狂信者",
-      "age": "32",
-      "sex": "男",
-      "origin": "日本",
-      "tags": [
-        "遺伝子の探索者"
-      ],
-      "imageId": null,
-      "stats": {
-        "STR": 16,
-        "CON": 11,
-        "POW": 18,
-        "DEX": 12,
-        "APP": 13,
-        "SIZ": 17,
-        "INT": 15,
-        "EDU": 17,
-        "HP": 14,
-        "MP": 18,
-        "SAN_current": 90,
-        "SAN_max": 99,
-        "アイデア": 75,
-        "幸運": 90,
-        "知識": 85,
-        "DB": "1d6"
-      },
-      "skills": [
-        {
-          "name": "回避",
-          "subname": null,
-          "value": 75,
-          "initial": 24,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 24,
-            "job": 51,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "キック",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "組み付き",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "こぶし（パンチ）",
-          "subname": "パンチ",
-          "value": 50,
-          "initial": 50,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true
-        },
-        {
-          "name": "頭突き",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "投擲",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "マーシャルアーツ",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "拳銃",
-          "subname": null,
-          "value": 75,
-          "initial": 20,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 20,
-            "job": 25,
-            "interest": 0,
-            "growth": 0,
-            "other": 30
-          }
-        },
-        {
-          "name": "サブマシンガン",
-          "subname": null,
-          "value": 50,
-          "initial": 15,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 35
-          }
-        },
-        {
-          "name": "ショットガン",
-          "subname": null,
-          "value": 50,
-          "initial": 30,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 30,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 20
-          }
-        },
-        {
-          "name": "マシンガン",
-          "subname": null,
-          "value": 50,
-          "initial": 15,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 35
-          }
-        },
-        {
-          "name": "ライフル",
-          "subname": null,
-          "value": 50,
-          "initial": 25,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 25
-          }
-        },
-        {
-          "name": "杖",
-          "subname": null,
-          "value": 70,
-          "initial": 1,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "戦闘系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 45,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "応急手当",
-          "subname": null,
-          "value": 30,
-          "initial": 30,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 30,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "鍵開け",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "隠す",
-          "subname": null,
-          "value": 70,
-          "initial": 15,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 55,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "隠れる",
-          "subname": null,
-          "value": 50,
-          "initial": 10,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 40,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "聞き耳",
-          "subname": null,
-          "value": 60,
-          "initial": 25,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 35,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "忍び歩き",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "写真術",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "精神分析",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "追跡",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "登攀",
-          "subname": null,
-          "value": 40,
-          "initial": 40,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 40,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "図書館",
-          "subname": null,
-          "value": 75,
-          "initial": 25,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 50,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "目星",
-          "subname": null,
-          "value": 70,
-          "initial": 25,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "探索系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 45,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "運転",
-          "subname": null,
-          "value": 20,
-          "initial": 20,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 20,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "機械修理",
-          "subname": null,
-          "value": 20,
-          "initial": 20,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 20,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "重機械操作",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "乗馬",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "水泳",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "製作",
-          "subname": "パン",
-          "value": 75,
-          "initial": 5,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 70,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "操縦",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "跳躍",
-          "subname": null,
-          "value": 25,
-          "initial": 25,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 25,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "電気修理",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "ナビゲート",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "変装",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "行動系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "言いくるめ",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "信用",
-          "subname": null,
-          "value": 15,
-          "initial": 15,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "説得",
-          "subname": null,
-          "value": 15,
-          "initial": 15,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 15,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "値切り",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "母国語",
-          "subname": null,
-          "value": 85,
-          "initial": 85,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "交渉系",
-          "known": true,
-          "breakdown": {
-            "initial": 85,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "他の言語",
-          "subname": "英語",
-          "value": 10,
-          "initial": null,
-          "hasCheck": true,
-          "isAllocated": false,
-          "category": "その他",
-          "known": false,
-          "breakdown": {
-            "initial": 1,
-            "job": 9,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "医学",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "オカルト",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "化学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "クトゥルフ神話",
-          "subname": null,
-          "value": 0,
-          "initial": 0,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true
-        },
-        {
-          "name": "芸術",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "経理",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "考古学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "コンピューター",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "心理学",
-          "subname": null,
-          "value": 70,
-          "initial": 5,
-          "hasCheck": true,
-          "isAllocated": true,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 65,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "人類学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "生物学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "地質学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "電子工学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "天文学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "博物学",
-          "subname": null,
-          "value": 10,
-          "initial": 10,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 10,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "物理学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "法律",
-          "subname": null,
-          "value": 5,
-          "initial": 5,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 5,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "薬学",
-          "subname": null,
-          "value": 1,
-          "initial": 1,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 1,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        },
-        {
-          "name": "歴史",
-          "subname": null,
-          "value": 20,
-          "initial": 20,
-          "hasCheck": false,
-          "isAllocated": false,
-          "category": "知識系",
-          "known": true,
-          "breakdown": {
-            "initial": 20,
-            "job": 0,
-            "interest": 0,
-            "growth": 0,
-            "other": 0
-          }
-        }
-      ],
-      "rawText": "﻿タイトル：かみあく\r\n\r\nキャラクター名：北條 茗明（ほうじょう めいあ）\r\n職業：狂信者\r\n年齢：32 / 性別：男\r\n出身：日本\r\n髪の色：黒 / 瞳の色：赤と紫 / 肌の色：並\r\n身長：193\r\n体重：おもため\r\n\r\n■能力値■\r\nHP：14\r\nMP：18\r\nSAN：90/99\r\n\r\n　　　　 STR　 CON　 POW　 DEX　 APP　 SIZ　 INT　 EDU　 HP　 MP\r\n作成時　　16　　11　　18　　12　　13　　17　　15　　17　　14　　18\r\n成長等\r\n他修正\r\n=合計=　　16　　11　　18　　12　　13　　17　　15　　17　　14　　18\r\n\r\n■技能■\r\n\r\n------------------------ 戦闘系技能 ------------------------\r\n習得/名前　　　　　　 現在値　習得/名前　　　 現在値　習得/名前　　　　　 現在値\r\n●《回避》　　　　　　75％　　　《キック》　　25％　　　《組み付き》　　　25％\r\n　《こぶし（パンチ）》50％　　　《頭突き》　　10％　　　《投擲》　　　　　25％\r\n　《マーシャルアーツ》1％　　 ●《拳銃》　　　75％　　●《サブマシンガン》50％\r\n●《ショットガン》　　50％　　●《マシンガン》50％　　●《ライフル》　　　50％\r\n●《杖》　　　　　　　70％　　　《》　　　　　％　　　　《》　　　　　　　％\r\n\r\n\r\n------------------------ 探索系技能 ------------------------\r\n習得/名前　　 現在値　習得/名前　　 現在値　習得/名前　　 現在値\r\n　《応急手当》30％　　　《鍵開け》　1％　　 ●《隠す》　　70％\r\n●《隠れる》　50％　　●《聞き耳》　60％　　　《忍び歩き》10％\r\n　《写真術》　10％　　　《精神分析》1％　　　 《追跡》　　10％\r\n　《登攀》　　40％　　●《図書館》　75％　　●《目星》　　70％\r\n\r\n\r\n------------------------ 行動系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　 現在値\r\n　《運転》　　　20％　　　《機械修理》20％　　　《重機械操作》1％\r\n　《乗馬》　　　5％　　　 《水泳》　　25％　　●《製作(パン)》75％\r\n　《操縦()》　　1％　　　 《跳躍》　　25％　　　《電気修理》　10％\r\n　《ナビゲート》10％　　　《変装》　　1％　　　 《》　　　　　％\r\n\r\n\r\n------------------------ 交渉系技能 ------------------------\r\n習得/名前　　　 現在値　習得/名前　　 現在値　習得/名前　　　　　　 現在値\r\n　《言いくるめ》5％　　　 《信用》　　15％　　　《説得》　　　　　　15％\r\n　《値切り》　　5％　　　 《母国語()》85％　　●《他の言語（英語）》10％\r\n\r\n\r\n------------------------ 知識系技能 ------------------------\r\n習得/名前　　　　　 現在値　習得/名前　　　　　 現在値　習得/名前　 現在値\r\n　《医学》　　　　　5％　　　 《オカルト》　　　5％　　　 《化学》　1％\r\n　《クトゥルフ神話》0％　　　 《芸術()》　　　　5％　　　 《経理》　10％\r\n　《考古学》　　　　1％　　　 《コンピューター》1％　　 ●《心理学》70％\r\n　《人類学》　　　　1％　　　 《生物学》　　　　1％　　　 《地質学》1％\r\n　《電子工学》　　　1％　　　 《天文学》　　　　1％　　　 《博物学》10％\r\n　《物理学》　　　　1％　　　 《法律》　　　　　5％　　　 《薬学》　1％\r\n　《歴史》　　　　　20％　　　《》　　　　　　　％　　　　《》　　　％\r\n\r\n\r\n■戦闘■\r\n\r\nダメージボーナス：1d6\r\n名称　　成功率　ダメージ　射程　　攻撃回数　装弾数　耐久力　/ 備考\r\nめん棒　　　70　1d6+db　　タッチ　　　　 1　　　 -　　　15　/ パン屋は持ってる。パンを伸ばす用。人も殴れる。\r\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　/\r\n\r\n\r\n■所持品■\r\n名称　単価　個数　価格　備考\r\n　　　　　　1　　 0\r\n　　　　　　1　　 0\r\n　　　　　　1　　 0\r\n　　　　　　1　　 0\r\n\r\n=所持品合計=　　　　　0\r\n\r\n所持金\r\n預金・借金\r\n\r\n■その他■\r\n\r\nメモ：\r\n特徴表\r\n・3-5 銃火器の達人\r\n　銃火器技能の初期値50%\r\n→狂信者の仕事柄扱いは学んでいる。ロマンの面で言えば剣とかのがかっこいいけど、実際現実で人を攫ったり贄のために殺したりする為の強さと携帯性の高さを考えたら銃が1番だった。非合法入手経路。\r\n\r\n・6-1 奇妙な幸運\r\n　神話生物によるランダム攻撃時に対象から除外\r\n→ニャルの信仰を始めてからいつの間にやら伴っていた運。元より運は良い方だった（POW18）が、それ以上の奇妙な幸運がある。なおこれまで神話生物とは遭遇していない（はずの）ため、どんな効果か本人は気付いていない。変な運の良さ自体は薄ら感じている。神のおかげだと思っている。\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\n職業技能の変更点（2010狂信者ベース）\r\n\r\n○任意の技能2種の部分\r\n『化学、電気修理、法律、薬学、ライフル、ショットガン、スタンガン』から2種の所を、選択肢に無い回避を追加。残り1つはショットガンを拳銃として選択。\r\n→脱法の為の法律、工作技能としての電気修理、他害技能としての戦闘技能や化学・薬学という解釈をしたため、交戦した際に必要となる技能として回避を採用。\r\n→現代日本において、大型になりがちなショットガンよりも拳銃の方が携帯性に優れており、取得や隠蔽に優れていると考えられる事から拳銃を採用。\r\n\r\n○説得\r\n説得技能を目星技能に変更\r\n→この性格なので他者を言葉で説き伏せようとはしない。やるなら物理。代わりに相手をよく観察して理解しようとはしてくれるので、観察眼という意味での目星に変更。\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\n「フゥーーーハッハッ！！！俺のパンは世界一！！！さぁ食え！！！」\r\n「おい貴様！！パンを残すな！！食材への冒涜だぞ！！……何？小麦アレルギー？\r\n……そうか……、寂しいな……仕方あるまい……お前の分は俺が食べておいてやろう……感謝しろ……」\r\n「何、折角の機会だ。楽しまねば損という物。喜ぶが良い、この俺と共にゲームに参加できるのだからな！」\r\n\r\n俺/お前、貴様/〇〇（呼び捨て、名前）\r\nカラーコード：ガーネット（#942343）\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\n偽名：北條 茗明（ほうじょう めいあ）\r\n本名：仁屋 流々亞（にや るるあ）\r\n\r\nやかましくて尊大な男。話し方と態度で勘違いされがちだがそんなに悪い奴ではない。尊大でやかましくて自尊心が高いだけ。\r\n信仰先が信仰先な事もあり、混沌とした事も大好き。面白い事にはすぐに食いつく。バグとかグリッチとかも好きなのでたまにAny%RTA動画とかも見てる。デスゲームなんかもそりゃ好きに決まっている。映画とか見るのも好き。楽しいから。\r\n\r\n狂信者である事を秘匿するためにパン屋を始めたが、これが案外面白く、今ではすっかりハマってしまっている。お金も稼げて美味しいためパンが好き。自分のパンに自信が大変ある。郊外でパン屋をやっている。それ1本でも生活できる程度には稼ぎもある。おかげで朝は早起きだし体力も力もある。ただし、採算度外視気味のため経理は無い。美味いパンを楽しく作って売れれば満足。\r\nそれはそれとして、狂信者がメインではあるので、人殺しなどの裏稼業な仕事を受けたりする事もある。手っ取り早くお金が稼げる上に、神への信仰の儀に処分前の死体を使えたりして便利なため……採算度外視でもやっていけるのはこの金があるから。\r\n\r\n何にでも価値を見出す。収集癖。変なものからレアなものまでなんでも集める。\r\n何か渡す時に謙遜とかすると「何？！人に物を渡す時に卑下するんじゃない！お前にとってはそれが価値ある物なのだろう？ならばそれを寄越せ！有難く貰ってやろう！」などと言う。本心ではある。PLとしては変なもの集めててもおかしく思われない為です。PCも薄らそれは思ってはいる。便利だな！くらい。案外強か。\r\n\r\n過去、幼少期に黒髪赤目の人物に神の存在を教えられた。果たしてそれが本物のニャルラトホテプの化身だったのか、ただの狂信者だったのかは分からないが、田舎の退屈な暮らしに飽き飽きしていた茗明にとってはまさに神の天啓だった。\r\nその邂逅以降、神の意志のような、大いなる混沌の流れのようなものを感知できるようになった茗明は、この世の愉快な物を神に捧げるべく狂信者として動くようになった。多分目をつけられた理由は名前が神の御名に似ていて愉快だったから程度の物な気もします。\r\n他の誰にも気付かれぬように神についての知識を深めては、面白く享楽的な物を探し、神に奉納する。\r\nそれが正しい手順かどうかはさておき、まぁ神を思う気持ちさえあれば届くだろう！と思っている。なんて言ったって、我が主は千の貌を持ち、畏敬を意のままにする素晴らしき神なのだから！神の気まぐれに信者に目を向ける事など、神にとってはいつだって起こし得る容易い事だろう！\r\n高圧的で傲慢ながらも他者をリスペクトする姿勢を崩さないのは、今関わる誰かが神の化身たる可能性を常に考えているからでもある。\r\n布教はしない事もないものの、基本的に狂信者や宗教関係者であることがバレるリスクの方が現代社会では高い事を理解しているため、状況を見ない限りは表にも出さない。\r\n\r\n他者への理解を示す姿勢はあるし、好意的に接してくる人には好意を抱くし、敵対的に接してくる人には「なんだ貴様は」となるけど、それはさておき目的の為なら容赦なく全員殺せるタイプ。さっきまで隣で笑ってたのに、神の天啓受けたり、必要な犠牲だとなれば、「神の望みが然らば」で殺せる。それはそれ、これはこれ。必要に応じて適宜切り捨てられるタイプ。傲慢たる所以のひとつ。\r\n\r\n信仰先の神を殺せるか？と言われると、それが神の意思であると思えるのであれば(メタ的に言えば言い訳がきくのであれば)出来るタイプ。人に殺された程度で神が死ぬ訳もあるまいし、あれだけの力を誇る神が人間如きに殺されてくれるのだから、何らかの意図があり面白がってその道を選んだのだろう、と判断しがちなタイプ。神を信じてるからこそ殺せる。\r\n\r\n神の身体を集め、神と相見える事を目的として参加しているため、願いが叶うという噂についても、仮に本当に叶うのならば「神への謁見」が叶えばいいや、という認知。\r\nそれはさておき、神の身体を集めて謁見するのと、願いが叶うのとが別枠の場合は「世界最高峰に美味いパンを焼けるようになりたい」が願いとなる。これについてはどちらも共に本心。嘘は無い。\r\n\r\n\r\n「ここで愉快な死に方をすれば、信仰者ではない貴様でも死後我が神に会えるかもしれんなぁ。俺に感謝して死ぬが良い」\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\n技能のあれそれ\r\n\r\n・回避、銃火器技能：狂信者としている。人を殺す側なので……神に捧げる贄を作る時にいる。\r\n・杖：パン屋さんなのでいる。普通にパン屋として使う目的のついでに、武器としての目的もある。殴ると人は死ぬし、パンはモチモチになる。\r\n・隠す：狂信者としている。痕跡を隠す目的でも、武器を隠す目的でも使う。ガタイがあるから他者を隠すのも出来るかもしれない。\r\n・隠れる：狂信者としている。忍び歩く目的に近い。ただし、元のガタイがでかいのと声がデカイので隠すよりかは控えめ。\r\n・聞き耳：パン屋としても狂信者としてもいる。パンや食材の匂いの確認が強い。人の話も聞ける。他者に意識を配るためそれなりに高め。\r\n・図書館：趣味。本を読むのが好き。また、神を信仰するようになってから関連書籍を探すために本を読み漁っていたため、本を見漁るのには慣れている。\r\n・目星：パン屋としても狂信者としてもいる。他者への目配りや観察眼としての目星。人の行動や視線の動きをよく見ている。\r\n・製作（パン）：パン屋として必須。パン作りが楽しくて仕方ないために着々と極めた結果の技能値。美味いパンを貴方に届けたい。\r\n・他の言語（英語）：狂信者として学んでいる。どうやら我が神のカルトは英語圏に支部のある物が多いらしい。学んでおいて損はなかろう。の精神で勉強中。\r\n・心理学：狂信者としてもパン屋としても必須。人間の思考パターンや行動の方向性などを学ぶ事により、店の売上の面でも、他者コントロールや布教の面でも有用。\r\n\r\n☪︎┈┈┈┈┈┈‧✧̣̥̇‧┈┈┈┈┈┈┈☪︎\r\n\r\nHO1：山羊(ヤギ)のパン屋さん🐐🍞\r\n神を呼ぶのが目的のHO-狂信者\r\n\r\n【秘匿HO】\r\nあなたはニャルラトホテプの狂信者だ。\r\n特に教団などに所属しているわけではないが、あなたには神の意志、大いなる混沌の流れのようなものを感じ取る力がある。\r\nつい最近、神の破片が一つの場所に集まっていくのを感じた。そして心のゆくままに、このデスゲームに参加した。\r\n神はどうやら、体を六つに分けられてしまったらしい。\r\n神の体の六つの部位を集め、「ニャルラトホテプと相見える」のがあなたの目的だ。\r\n\r\n【職業技能】\r\n職業技能はルールブックから狂信者を選択し取得すること。\r\n取得技能を改変する場合はその旨をキャラクターシートに追記する\r\n\r\n■簡易用■\r\n北條 茗明（ほうじょう めいあ）(男) 職業:狂信者 年齢:32　PL:\r\nSTR:16　　DEX:12　　INT:15　ｱｲﾃﾞｱ:75\r\nCON:11　　APP:13　　POW:18　　幸 運:90\r\nSIZ:17　SAN:99　EDU:17　知 識:85\r\nH P:14　　M P:18　　回避:dex*2　　ﾀﾞﾒｰｼﾞﾎﾞｰﾅｽ:1d6\r\n――――――――――――――――――――――――――\r\n[技能]（職業技能点:340 個人技能点:150） (書式:職業/個人<成長>[その他])\r\n\r\n――――――――――――――――――――――――――\r\n[持ち物]\r\n・武器\r\n――――――――ここに記入――――――――\r\n・防具\r\n――――――――ここに記入――――――――\r\n・所持品\r\n――――――――ここに記入――――――――\r\n\r\n[プロフィール]",
-      "_updatedAt": null,
-      "_txtHash": "5281056baeff9837"
     },
     {
       "charaId": "5556402",
